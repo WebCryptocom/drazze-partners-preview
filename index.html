@@ -550,6 +550,18 @@ h2,.gl h2{font-weight:600;letter-spacing:-.02em}
 }
 @media(max-width:860px){.lem{width:96px;height:128px}.steps{padding-right:84px}}
 @media(max-width:520px){.pst h3{font-size:20px}.pst p{font-size:15.5px}.pst{gap:16px}}
+/* --- телефон: ровно и чётко, без 3D-наклонов и размытых теней --- */
+@media(max-width:860px),(hover:none){
+.t3 .tv{perspective:none}
+.t3 .tfl,.t3.tg .tfl,.t3.tv2 .tfl,.t3.tc3 .tfl,.subv .tfl,.fi{animation:none!important;transform:none!important;transform-style:flat!important}
+.t3 .tv img{transform:none!important;transition:none!important}
+.t3 .tv::before{animation:none!important}
+.subv{perspective:none}.subv::before{display:none}.subv img{filter:none!important}
+.mf.f1,.mf.f2,.mf.f3{transform:none!important}
+.pdx:hover .mf.f1,.pdx:hover .mf.f2,.pdx:hover .mf.f3{transform:none!important}
+.hero-fig,.hero-fig img{transform:none!important}
+img{image-rendering:auto}
+}
 @media(prefers-reduced-motion:reduce){.t3 .tfl,.t3 .tv::before{animation:none!important}.mline{stroke-dashoffset:0!important}.marea,.mdot{opacity:1!important}.subv .tfl{animation:none!important}.t3 .tfl{animation:none!important}.rf{stroke-dashoffset:270.2!important}.orb{animation:none!important}.alerts span{opacity:1!important;transform:none!important}.inf path{stroke-dashoffset:0!important;animation:none!important}.wk span{transform:none!important}.sl{stroke-dashoffset:0!important}.sa{opacity:1!important}.chat .b{opacity:1!important;transform:none!important}.mt{animation:none!important}*{animation:none!important;transition:none!important}.js .rv,.js .chip{opacity:1;transform:none}.hero h1 .ln>span{transform:none}.chart path{stroke-dashoffset:0}.cl{stroke-dashoffset:0}.ca,.dot{opacity:1}.fr i::after{width:var(--w)}.rung{opacity:1}.pst{opacity:1}}
 </style></head>
 <body>
@@ -647,7 +659,7 @@ h2,.gl h2{font-weight:600;letter-spacing:-.02em}
   <article class="pc pf rv">
    <span class="pn">06</span>
    <div class="pft"><h3>Субпартнёрка 5%</h3><p>Приводите партнёров и получайте процент с их игроков.</p></div>
-   <div class="subv"><div class="tfl"><img src="img/sub_lemurs.webp" alt="Вы и три ваших партнёра"></div></div>
+   <div class="subv"><div class="tfl"><img src="img/sub_lemurs.webp?v=2" alt="Вы и три ваших партнёра"></div></div>
   </article>
 
   <article class="pc psx rv" id="streamers" style="--d:1">

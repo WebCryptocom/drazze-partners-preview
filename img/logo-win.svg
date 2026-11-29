@@ -1,0 +1,7 @@
+<svg width="120" height="41" viewBox="0 0 120 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#f)"><path d="M14.00 7.18L17.10 7.18L24.70 31.17L21.60 31.17Z" fill="white"/><path d="M29.45 7.18L32.55 7.18L24.70 31.17L21.60 31.17Z" fill="white"/><path d="M29.45 7.18L32.55 7.18L40.40 31.17L37.30 31.17Z" fill="white"/><path d="M44.90 7.18L48.00 7.18L40.40 31.17L37.30 31.17Z" fill="white"/><path d="M68.00 7.18L70.70 7.18L70.70 31.17L68.00 31.17Z" fill="white"/><path d="M90.70 7.18L93.40 7.18L93.40 31.17L90.70 31.17Z" fill="white"/><path d="M110.00 7.18L112.70 7.18L112.70 31.17L110.00 31.17Z" fill="white"/><path d="M90.70 7.18L94.80 7.18L112.70 31.17L108.60 31.17Z" fill="white"/></g>
+<defs><filter id="f" x="0" y="0" width="120" height="41" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="a"/><feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="h"/>
+<feOffset dy="0.944231"/><feGaussianBlur stdDeviation="4.00118"/><feComposite in2="h" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.7798 0 0 0 0 0.0562838 0 0 0 0 1 0 0 0 0.8 0"/>
+<feBlend mode="normal" in2="a" result="e"/><feBlend mode="normal" in="SourceGraphic" in2="e" result="s"/></filter></defs></svg>

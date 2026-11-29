@@ -768,8 +768,7 @@ img{image-rendering:auto}
  </div></div></section>
 
 <section class="apply" id="apply"><div class="glow" id="glow"></div><img class="alem2" src="img/lemur_stand.webp" srcset="img/lemur_stand_m.webp 420w, img/lemur_stand.webp 584w" sizes="(max-width:1100px) 300px, 584px" alt="" aria-hidden="true"><div class="wrap"><div class="ag">
- <div class="ac rv"><span class="eyebrow">Заявка</span><h2>Станьте партнёром DRAZZE WIN</h2><p>Оставьте заявку или напишите менеджеру напрямую. Ответим в течение дня.</p>
-  <div class="contact"><span>Telegram:</span><code id="tg">@drazze_partners</code><button class="btn o" type="button" id="copy" style="padding:9px 16px;font-size:12px">Скопировать</button></div>
+ <div class="ac rv"><span class="eyebrow">Заявка</span><h2>Станьте партнёром DRAZZE WIN</h2><p>Оставьте заявку, и менеджер ответит в течение дня.</p>
   </div>
  <form class="rv" style="--d:1" onsubmit="return false"><label>Имя или ник<input placeholder="Как к вам обращаться"></label><label>Telegram<input placeholder="@username"></label>
   <label>Основной источник трафика<select><option>Telegram-каналы</option><option>Стримы (Kick, Telegram)</option><option>Почтовая база с согласием</option><option>SEO и сайты</option><option>In-app и push</option><option>Другое</option></select></label>
@@ -843,7 +842,6 @@ if(!rm){addEventListener('scroll',stepR,{passive:true});stepP()}else{pst.forEach
 /* свет и магнитная кнопка в заявке */
 var ap=$('#apply'),gl=$('#glow'),mag=$('#mag');
 ap.addEventListener('mousemove',function(e){if(rm)return;var r=ap.getBoundingClientRect();gl.style.setProperty('--ax',(e.clientX-r.left)+'px');gl.style.setProperty('--ay',(e.clientY-r.top)+'px');var b=mag.getBoundingClientRect(),dx=e.clientX-(b.left+b.width/2),dy=e.clientY-(b.top+b.height/2),d=Math.hypot(dx,dy);mag.style.transform=d<140?'translate('+dx*.18+'px,'+dy*.25+'px)':''});
-$('#copy').addEventListener('click',function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText($('#tg').textContent):Promise.resolve()).then(function(){b.textContent='Скопировано';setTimeout(function(){b.textContent='Скопировать'},1600)})});
 })();
 </script>
 </body></html>

@@ -562,6 +562,15 @@ h2,.gl h2{font-weight:600;letter-spacing:-.02em}
 .hero-fig,.hero-fig img{transform:none!important}
 img{image-rendering:auto}
 }
+/* --- три шага на телефоне: лемур стоит спокойно, без прыжков --- */
+@media(max-width:860px){
+.lem{position:static!important;grid-row:1;grid-column:1;justify-self:center;width:104px;height:140px;margin:0 0 6px}
+.lem img{transition:none!important;transform:none!important}
+.lem img:not(:first-of-type){display:none}
+.lem .sh{display:none}
+.steps{grid-row:2;grid-column:1;padding-right:0}
+.lem.hop,.lem.hop .sh{animation:none!important}
+}
 @media(prefers-reduced-motion:reduce){.t3 .tfl,.t3 .tv::before{animation:none!important}.mline{stroke-dashoffset:0!important}.marea,.mdot{opacity:1!important}.subv .tfl{animation:none!important}.t3 .tfl{animation:none!important}.rf{stroke-dashoffset:270.2!important}.orb{animation:none!important}.alerts span{opacity:1!important;transform:none!important}.inf path{stroke-dashoffset:0!important;animation:none!important}.wk span{transform:none!important}.sl{stroke-dashoffset:0!important}.sa{opacity:1!important}.chat .b{opacity:1!important;transform:none!important}.mt{animation:none!important}*{animation:none!important;transition:none!important}.js .rv,.js .chip{opacity:1;transform:none}.hero h1 .ln>span{transform:none}.chart path{stroke-dashoffset:0}.cl{stroke-dashoffset:0}.ca,.dot{opacity:1}.fr i::after{width:var(--w)}.rung{opacity:1}.pst{opacity:1}}
 </style></head>
 <body>
@@ -659,7 +668,7 @@ img{image-rendering:auto}
   <article class="pc pf rv">
    <span class="pn">06</span>
    <div class="pft"><h3>Субпартнёрка 5%</h3><p>Приводите партнёров и получайте процент с их игроков.</p></div>
-   <div class="subv"><div class="tfl"><img src="img/sub_lemurs.webp?v=2" alt="Вы и три ваших партнёра"></div></div>
+   <div class="subv"><div class="tfl"><img src="img/sub_lemurs.webp?v=3" alt="Вы и три ваших партнёра"></div></div>
   </article>
 
   <article class="pc psx rv" id="streamers" style="--d:1">
@@ -815,12 +824,14 @@ var liveC=$('#liveC');if(liveC&&!rm){var lc=128540;setTimeout(function(){setInte
 if(!rm&&matchMedia('(hover:hover)').matches){$$('.mat').forEach(function(m){m.addEventListener('mousemove',function(e){var r=m.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;m.style.transform='perspective(800px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)'});m.addEventListener('mouseleave',function(){m.style.transform=''})})}
 /* три шага: лемур бежит вниз и прыгает на каждом шаге */
 var path=$('#path'),pst=$$('.pst'),lem=$('#lem'),limg=$$('img',lem),rail=$('.rail i'),cur=-1;
-function stepP(){var r=path.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.55-r.top)/r.height));
- if(innerWidth>860){var maxTop=path.offsetHeight-lem.offsetHeight;lem.style.top=(p*maxTop)+'px'}
+var stepT=0;
+function stepP(){var mob=innerWidth<=860,r=path.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.55-r.top)/r.height));
+ if(!mob){var maxTop=path.offsetHeight-lem.offsetHeight;lem.style.top=(p*maxTop)+'px'}
  rail.style.height=(p*100)+'%';var idx=p<.3?0:(p<.64?1:2);
- pst.forEach(function(s,i){s.classList.toggle('on',i<=idx)});
- if(idx!==cur){cur=idx;limg.forEach(function(im,i){im.classList.toggle('on',i===idx)});lem.classList.remove('hop');void lem.offsetWidth;lem.classList.add('hop')}}
-if(!rm){addEventListener('scroll',stepP,{passive:true});stepP()}else{pst.forEach(function(x){x.classList.add('on')});limg.forEach(function(im,i){im.classList.toggle('on',i===2)})}
+ if(idx!==cur){pst.forEach(function(s,i){s.classList.toggle('on',i<=idx)});
+  if(!mob){limg.forEach(function(im,i){im.classList.toggle('on',i===idx)});lem.classList.remove('hop');void lem.offsetWidth;lem.classList.add('hop')}cur=idx}}
+function stepR(){if(stepT)return;stepT=requestAnimationFrame(function(){stepT=0;stepP()})}
+if(!rm){addEventListener('scroll',stepR,{passive:true});stepP()}else{pst.forEach(function(x){x.classList.add('on')});limg.forEach(function(im,i){im.classList.toggle('on',i===2)})}
 /* свет и магнитная кнопка в заявке */
 var ap=$('#apply'),gl=$('#glow'),mag=$('#mag');
 ap.addEventListener('mousemove',function(e){if(rm)return;var r=ap.getBoundingClientRect();gl.style.setProperty('--ax',(e.clientX-r.left)+'px');gl.style.setProperty('--ay',(e.clientY-r.top)+'px');var b=mag.getBoundingClientRect(),dx=e.clientX-(b.left+b.width/2),dy=e.clientY-(b.top+b.height/2),d=Math.hypot(dx,dy);mag.style.transform=d<140?'translate('+dx*.18+'px,'+dy*.25+'px)':''});

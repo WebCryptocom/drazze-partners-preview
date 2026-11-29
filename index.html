@@ -571,6 +571,13 @@ img{image-rendering:auto}
 .steps{grid-row:2;grid-column:1;padding-right:0}
 .lem.hop,.lem.hop .sh{animation:none!important}
 }
+/* --- телефон: без лемуров в шагах и в субпартнёрке (тяжело для телефона) --- */
+@media(max-width:860px){
+.lem{display:none!important}
+.path{display:block}.steps{padding-right:0;grid-row:auto}
+.subv{display:none!important}
+.pf{min-height:0}
+}
 @media(prefers-reduced-motion:reduce){.t3 .tfl,.t3 .tv::before{animation:none!important}.mline{stroke-dashoffset:0!important}.marea,.mdot{opacity:1!important}.subv .tfl{animation:none!important}.t3 .tfl{animation:none!important}.rf{stroke-dashoffset:270.2!important}.orb{animation:none!important}.alerts span{opacity:1!important;transform:none!important}.inf path{stroke-dashoffset:0!important;animation:none!important}.wk span{transform:none!important}.sl{stroke-dashoffset:0!important}.sa{opacity:1!important}.chat .b{opacity:1!important;transform:none!important}.mt{animation:none!important}*{animation:none!important;transition:none!important}.js .rv,.js .chip{opacity:1;transform:none}.hero h1 .ln>span{transform:none}.chart path{stroke-dashoffset:0}.cl{stroke-dashoffset:0}.ca,.dot{opacity:1}.fr i::after{width:var(--w)}.rung{opacity:1}.pst{opacity:1}}
 </style></head>
 <body>

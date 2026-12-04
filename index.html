@@ -581,6 +581,25 @@ img{image-rendering:auto}
 }
 .rung b{white-space:nowrap}.rung b.infin{font-size:52px;line-height:.8}.rung{grid-template-columns:minmax(78px,auto) 1fr}
 .mbig b{white-space:nowrap}.mc:not(.mcm) .mbig b{font-size:clamp(40px,4.3vw,64px)}
+/* --- блог --- */
+.bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.bcard{position:relative;display:grid;gap:12px;align-content:stretch;grid-template-rows:auto auto 1fr auto;padding:28px;border-radius:22px;border:1px solid rgba(233,185,73,.14);background:linear-gradient(180deg,#0F0A19,#09050F);box-shadow:inset 0 1px 0 rgba(255,255,255,.05);text-decoration:none;color:inherit;transition:transform .3s var(--e),border-color .3s}
+.bcard:hover{transform:translateY(-5px);border-color:rgba(233,185,73,.45)}
+.bt{justify-self:start;font:500 11.5px var(--fm);letter-spacing:.14em;text-transform:uppercase;color:#E9B949;border:1px solid rgba(233,185,73,.35);padding:5px 10px;border-radius:999px}
+.bcard h3{font:600 clamp(19px,1.5vw,23px)/1.25 var(--fd);letter-spacing:-.01em}
+.bcard p{color:rgba(214,206,236,.66);font-size:15px;line-height:1.55;margin:0}
+.bm{display:flex;align-items:center;gap:14px;margin-top:8px;padding-top:16px;border-top:1px solid rgba(233,185,73,.16);font:500 12px var(--fm);color:rgba(214,206,236,.5)}.bm i{font-style:normal}.bm b{margin-left:auto;color:#F5DA9B;font:600 13px var(--fb)}
+.rdr{position:fixed;inset:0;z-index:100;background:rgba(6,3,12,.98);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.rdr[hidden]{display:none}
+.rdr-in{position:relative;max-width:740px;margin:0 auto;padding:70px 24px 90px;display:grid;gap:18px}
+.rdr-x{position:fixed;right:22px;top:20px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(233,185,73,.4);background:rgba(15,10,25,.9);color:#F5DA9B;font-size:16px;cursor:pointer}
+.rdr h2{font:600 clamp(26px,3.4vw,40px)/1.15 var(--fd);letter-spacing:-.02em}
+.rdr-m{font:500 12px var(--fm);color:rgba(214,206,236,.5)}
+.rdr-b{display:grid;gap:14px;color:rgba(224,218,242,.82);font-size:17px;line-height:1.7}
+.rdr-b h4{font:600 20px var(--fd);margin:14px 0 0;color:#fff}.rdr-b p{margin:0}.rdr-b ul,.rdr-b ol{margin:0;padding-left:22px;display:grid;gap:6px}.rdr-b b{color:#F5DA9B}
+.rdr-c{justify-self:start;margin-top:14px}
+body.rdr-open{overflow:hidden}
+@media(max-width:900px){.bgrid{grid-template-columns:1fr}.bcard{padding:24px}}
 @media(prefers-reduced-motion:reduce){.t3 .tfl,.t3 .tv::before{animation:none!important}.mline{stroke-dashoffset:0!important}.marea,.mdot{opacity:1!important}.subv .tfl{animation:none!important}.t3 .tfl{animation:none!important}.rf{stroke-dashoffset:270.2!important}.orb{animation:none!important}.alerts span{opacity:1!important;transform:none!important}.inf path{stroke-dashoffset:0!important;animation:none!important}.wk span{transform:none!important}.sl{stroke-dashoffset:0!important}.sa{opacity:1!important}.chat .b{opacity:1!important;transform:none!important}.mt{animation:none!important}*{animation:none!important;transition:none!important}.js .rv,.js .chip{opacity:1;transform:none}.hero h1 .ln>span{transform:none}.chart path{stroke-dashoffset:0}.cl{stroke-dashoffset:0}.ca,.dot{opacity:1}.fr i::after{width:var(--w)}.rung{opacity:1}.pst{opacity:1}}
 </style></head>
 <body>
@@ -588,7 +607,7 @@ img{image-rendering:auto}
 
 <header class="topbar"><div class="wrap">
  <a class="logo" href="#top" aria-label="DRAZZE Partners"><span class="lg"><img src="img/logo-drazze.svg" alt="DRAZZE"><img src="img/logo-win.svg" alt="WIN"></span><span class="lp">PARTNERS</span></a>
- <nav class="nav" id="nav"><a href="#terms">Условия</a><a href="#materials">Материалы</a><a href="#streamers">Стримерам</a><a href="#faq">Вопросы</a></nav>
+ <nav class="nav" id="nav"><a href="#terms">Условия</a><a href="#materials">Материалы</a><a href="#streamers">Стримерам</a><a href="#blog">Блог</a><a href="#faq">Вопросы</a></nav>
  <div class="hr"><span class="tagp"><i></i>Закрытая программа</span><a class="btn" href="#apply">Вступить →</a></div><span class="progress" id="prog"></span></header>
 
 <section class="hero" id="top">
@@ -769,6 +788,52 @@ img{image-rendering:auto}
   </div>
  </div></div></section>
 
+<section id="blog" data-tone="violet"><div class="wrap">
+ <div class="sec-head rv"><span class="eyebrow">Блог</span><h2>Читайте перед стартом</h2><p>Короткие разборы: как устроена платформа, как считаются выплаты и что партнёру нельзя.</p></div>
+ <div class="bgrid">
+  <a class="bcard rv" href="#blog/catalog" data-art="catalog"><span class="bt">Платформа</span><h3>Каталог DRAZZE WIN в цифрах: кто даёт больше всего игр</h3><p>206 провайдеров и более 20 тысяч игр. Кто в лидерах и что это даёт игроку.</p><span class="bm"><i>4 декабря</i><i>3 мин</i><b>Читать →</b></span></a>
+  <a class="bcard rv" style="--d:1" href="#blog/models" data-art="models"><span class="bt">Условия</span><h3>RevShare и Гибрид простыми словами</h3><p>Два способа получать деньги: чем отличаются и кому что подходит.</p><span class="bm"><i>4 декабря</i><i>3 мин</i><b>Читать →</b></span></a>
+  <a class="bcard rv" style="--d:2" href="#blog/rules" data-art="rules"><span class="bt">Правила</span><h3>Правила трафика: что партнёру нельзя</h3><p>Запрещённые источники, обещания и действия, и признаки трафика, который мы не принимаем.</p><span class="bm"><i>4 декабря</i><i>2 мин</i><b>Читать →</b></span></a>
+ </div>
+</div></section>
+
+<div id="blogdata" hidden>
+ <article data-slug="catalog" data-title="Каталог DRAZZE WIN в цифрах: кто даёт больше всего игр" data-tag="Платформа" data-meta="4 декабря · 3 мин">
+  <p>На платформе DRAZZE WIN собрано более 20 тысяч игр от 206 провайдеров. Для партнёра это простой аргумент: игроку не нужно уходить на другой сайт, а вам не нужно искать другой оффер.</p>
+  <h4>Кто даёт больше всего игр</h4>
+  <ol><li>Playtech: 786 игр</li><li>Spinomenal: 732 игры</li><li>Pragmatic Play: 652 игры</li><li>Evolution: 616 игр</li><li>Foxi: 576 игр</li><li>Play'n GO: 477 игр</li><li>VoltEnt: 408 игр</li><li>Red Tiger: 355 игр</li><li>TaDa Gaming: 286 игр</li><li>Hacksaw Gaming: 272 игры</li></ol>
+  <h4>Что внутри каталога</h4>
+  <p>Слоты, live-игры, краш, игровые шоу, рулетка, карточные игры, лотерея и покер. Разные форматы привлекают разную аудиторию: любителям быстрых раундов подходят краш и шоу, тем, кто любит атмосферу казино, подойдут live и рулетка.</p>
+  <h4>Что это значит для партнёра</h4>
+  <p>Шире выбор, проще подобрать подачу под вашу аудиторию и тему канала. Цифры каталога мы обновляем по мере появления новых игр.</p>
+ </article>
+ <article data-slug="models" data-title="RevShare и Гибрид простыми словами" data-tag="Условия" data-meta="4 декабря · 3 мин">
+  <p>В DRAZZE WIN есть два способа получать деньги. Они подходят разным партнёрам, и выбрать можно под свой формат трафика.</p>
+  <h4>RevShare</h4>
+  <p>Вы получаете до 50% дохода от приведённых игроков. Ставка действует с первого игрока, без порогов и без срока давности, пока игрок играет. Выплаты приходят каждую неделю в USDT, минимум на вывод 10 долларов.</p>
+  <p><b>Подходит</b> тем, кто строит аудиторию надолго: доход растёт вместе с ней.</p>
+  <h4>Гибрид</h4>
+  <p>Часть выплаты вы получаете сразу, часть с игры игрока. Фиксированная часть составляет 20–30 USDT, плюс доля от игры. Условия мы обсуждаем индивидуально.</p>
+  <p><b>Подходит</b> тем, кому нужен быстрый старт и постоянный объём.</p>
+  <h4>Как выбрать</h4>
+  <p>Если вы ведёте канал, блог или сообщество и планируете работать долго, берите RevShare. Если нужен быстрый первый заработок на потоке, посмотрите гибрид. Менеджер поможет определиться по вашему источнику трафика.</p>
+ </article>
+ <article data-slug="rules" data-title="Правила трафика: что партнёру нельзя" data-tag="Правила" data-meta="4 декабря · 2 мин">
+  <p>Чтобы работать спокойно и получать выплаты без споров, партнёру важно знать правила. Ниже самое главное.</p>
+  <h4>Запрещённые источники и аудитории</h4>
+  <ul><li>Привлечение аудитории младше 18 лет.</li><li>Спам и массовые рассылки от имени DRAZZE WIN.</li><li>Мотивированный трафик: пользователи, которых нанимают за вознаграждение ради регистрации.</li></ul>
+  <h4>Запрещённые обещания</h4>
+  <ul><li>Представлять азартные игры как способ заработка.</li></ul>
+  <h4>Запрещённые действия партнёра</h4>
+  <ul><li>Регистрироваться и играть по собственной реферальной ссылке.</li><li>Создавать несколько кабинетов ради дополнительных вознаграждений.</li><li>Делиться партнёрским вознаграждением с игроками.</li></ul>
+  <h4>Признаки трафика, который мы не принимаем</h4>
+  <ul><li>Много регистраций при почти полном отсутствии депозитов.</li><li>Депозиты ровно на минимальный порог.</li><li>Несколько пользователей с одного устройства или IP-адреса.</li></ul>
+  <p>Полный список правил менеджер пришлёт при подключении.</p>
+ </article>
+</div>
+
+<div class="rdr" id="rdr" hidden><div class="rdr-in"><button class="rdr-x" type="button" id="rdrx" aria-label="Закрыть">✕</button><span class="bt" id="rdrt"></span><h2 id="rdrh"></h2><div class="rdr-m" id="rdrm"></div><div class="rdr-b" id="rdrb"></div><a class="btn rdr-c" href="#apply" id="rdrc">Стать партнёром →</a></div></div>
+
 <section class="apply" id="apply"><div class="glow" id="glow"></div><img class="alem2" src="img/lemur_stand.webp" srcset="img/lemur_stand_m.webp 420w, img/lemur_stand.webp 584w" sizes="(max-width:1100px) 300px, 584px" alt="" aria-hidden="true"><div class="wrap"><div class="ag">
  <div class="ac rv"><span class="eyebrow">Заявка</span><h2>Станьте партнёром DRAZZE WIN</h2><p>Оставьте заявку, и менеджер ответит в течение дня.</p>
   </div>
@@ -845,5 +910,11 @@ if(!rm){addEventListener('scroll',stepR,{passive:true});stepP()}else{pst.forEach
 var ap=$('#apply'),gl=$('#glow'),mag=$('#mag');
 ap.addEventListener('mousemove',function(e){if(rm)return;var r=ap.getBoundingClientRect();gl.style.setProperty('--ax',(e.clientX-r.left)+'px');gl.style.setProperty('--ay',(e.clientY-r.top)+'px');var b=mag.getBoundingClientRect(),dx=e.clientX-(b.left+b.width/2),dy=e.clientY-(b.top+b.height/2),d=Math.hypot(dx,dy);mag.style.transform=d<140?'translate('+dx*.18+'px,'+dy*.25+'px)':''});
 })();
+/* блог: читалка */
+(function(){var rd=document.getElementById('rdr');if(!rd)return;var arts={};document.querySelectorAll('#blogdata article').forEach(function(a){arts[a.dataset.slug]=a});
+function openA(slug){var a=arts[slug];if(!a)return;document.getElementById('rdrt').textContent=a.dataset.tag;document.getElementById('rdrh').textContent=a.dataset.title;document.getElementById('rdrm').textContent=a.dataset.meta;document.getElementById('rdrb').innerHTML=a.innerHTML;rd.hidden=false;rd.scrollTop=0;document.body.classList.add('rdr-open')}
+function closeA(){rd.hidden=true;document.body.classList.remove('rdr-open');if(location.hash.indexOf('#blog/')===0)history.replaceState(null,'','#blog')}
+function route(){var m=location.hash.match(/^#blog\/(.+)$/);if(m)openA(m[1]);else if(!rd.hidden){rd.hidden=true;document.body.classList.remove('rdr-open')}}
+addEventListener('hashchange',route);document.getElementById('rdrx').addEventListener('click',closeA);document.getElementById('rdrc').addEventListener('click',closeA);addEventListener('keydown',function(e){if(e.key==='Escape'&&!rd.hidden)closeA()});route()})();
 </script>
 </body></html>

@@ -579,7 +579,7 @@ img{image-rendering:auto}
 .play i svg{width:13px;height:15px;fill:currentColor;display:block;margin-left:2px}.play i{color:#F5DA9B;transition:background .25s,border-color .25s,color .25s}.play:hover i{background:rgba(233,185,73,.14);border-color:#E9B949;color:#fff}
 @media(max-width:860px){.subv{max-width:520px;margin:0 auto}
 }
-.rung b{white-space:nowrap}.rung{grid-template-columns:minmax(78px,auto) 1fr}
+.rung b{white-space:nowrap}.rung b.infin{font-size:52px;line-height:.8}.rung{grid-template-columns:minmax(78px,auto) 1fr}
 .mbig b{white-space:nowrap}.mc:not(.mcm) .mbig b{font-size:clamp(40px,4.3vw,64px)}
 @media(prefers-reduced-motion:reduce){.t3 .tfl,.t3 .tv::before{animation:none!important}.mline{stroke-dashoffset:0!important}.marea,.mdot{opacity:1!important}.subv .tfl{animation:none!important}.t3 .tfl{animation:none!important}.rf{stroke-dashoffset:270.2!important}.orb{animation:none!important}.alerts span{opacity:1!important;transform:none!important}.inf path{stroke-dashoffset:0!important;animation:none!important}.wk span{transform:none!important}.sl{stroke-dashoffset:0!important}.sa{opacity:1!important}.chat .b{opacity:1!important;transform:none!important}.mt{animation:none!important}*{animation:none!important;transition:none!important}.js .rv,.js .chip{opacity:1;transform:none}.hero h1 .ln>span{transform:none}.chart path{stroke-dashoffset:0}.cl{stroke-dashoffset:0}.ca,.dot{opacity:1}.fr i::after{width:var(--w)}.rung{opacity:1}.pst{opacity:1}}
 </style></head>
@@ -595,7 +595,7 @@ img{image-rendering:auto}
  <div class="hero-fig" id="fig"><div class="fi"><img src="img/lemur_hero_face.jpg?v=8" alt="Лемур DRAZZE в кресле на фоне ночного города"></div></div><div class="spot" id="spot"></div>
  <div class="wrap"><div class="hero-copy">
   <span class="eyebrow">Партнёрская программа DRAZZE WIN</span>
-  <h1><span class="ln" style="--i:0"><span><span class="g">50%</span> с первого</span></span><span class="ln"><span style="--i:1">игрока.</span></span><span class="ln"><span class="g" style="--i:2">Для первых.</span></span></h1>
+  <h1><span class="ln" style="--i:0"><span><span class="g">50%</span> с первого</span></span><span class="ln"><span style="--i:1">игрока.</span></span><span class="ln"><span class="g" style="--i:2">Навсегда.</span></span></h1>
   <p class="lead">Платим до 50% дохода с каждого игрока. <b>Каждую неделю, в USDT.</b></p>
   <div class="cta"><a class="btn" href="#apply">Стать партнёром →</a><a class="play" href="#terms"><i><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 1.2v11.6c0 .5.5.8.9.5l9-5.8a.6.6 0 0 0 0-1L2.4.7c-.4-.3-.9 0-.9.5z"/></svg></i>Смотреть условия</a></div>
  </div></div>
@@ -603,7 +603,7 @@ img{image-rendering:auto}
 </section>
 
 <section class="facts"><div class="wrap">
- <div class="fact rv"><span class="v gold" data-n="50" data-s="%">50%</span><span class="k">с первого игрока, для первых партнёров</span></div>
+ <div class="fact rv"><span class="v gold" data-n="50" data-s="%">50%</span><span class="k">с первого игрока, пожизненно</span></div>
  <div class="fact rv" style="--d:1"><span class="v" data-n="7" data-s=" дней">7 дней</span><span class="k">проверяем игроков, потом выплата</span></div>
  <div class="fact rv" style="--d:2"><span class="v" data-n="10" data-p="$">$10</span><span class="k">минимум на вывод в USDT</span></div>
  <div class="fact rv" style="--d:3"><span class="v" data-n="20369" data-p="от ">от 20 369</span><span class="k">игр от 206 провайдеров на платформе</span></div>
@@ -612,10 +612,10 @@ img{image-rendering:auto}
 <section class="big" id="terms" data-tone="violet"><div class="ghost" aria-hidden="true">50</div><div class="wrap"><div class="grid">
  <div class="rv"><span class="eyebrow">RevShare</span>
   <div class="big-n" id="bn">50%</div>
-  <p class="t">Половина дохода от ваших игроков в первый месяц. Дальше условия обсуждаем вместе.</p></div>
+  <p class="t">Половина дохода от ваших игроков. Пока они играют, без срока давности.</p></div>
  <div class="lad" id="lad">
   <div class="rung" data-at="0"><b>50%</b><span><em>Ставка</em>с первого игрока, без порогов</span><div class="bar"><i style="--w:100%"></i></div></div>
-  <div class="rung" data-at=".38"><b>1 мес</b><span><em>Старт</em>для первых партнёров, дальше обсуждаем</span><div class="bar"><i style="--w:100%"></i></div></div>
+  <div class="rung" data-at=".38"><b class="infin">∞</b><span><em>Срок</em>пока игрок играет, без срока давности</span><div class="bar"><i style="--w:100%"></i></div></div>
   <div class="rung" data-at=".72"><b>7 дн</b><span><em>Проверка</em>потом USDT на ваш кошелёк</span><div class="bar"><i style="--w:100%"></i></div></div>
  </div></div></div></section>
 
@@ -626,7 +626,7 @@ img{image-rendering:auto}
   <article class="pc pa tg t3 rv">
    <span class="pn">01</span>
    <div class="tv"><div class="tfl"><img src="img/o1.webp?v=2" alt="" loading="lazy"></div></div>
-   <div class="ttx"><h3>50% для первых</h3><p>Первый месяц ставка 50% с первого игрока, без порогов. Дальше условия обсуждаем под ваш объём.</p></div>
+   <div class="ttx"><h3>До 50% пожизненно</h3><p>Ставка не падает и не сгорает, пока игрок играет. Без порогов и без срока давности.</p></div>
   </article>
 
   <article class="pc pbx tv2 t3 rv" style="--d:1">
@@ -646,7 +646,7 @@ img{image-rendering:auto}
    <div class="mwide">
     <div class="mtxt">
      <h3>Материалы с лемуром</h3>
-     <p>Ролики и баннеры с лемуром делаем под ваш канал. Не архив, а новое.</p><p class="m2">Лемур — лицо бренда: один персонаж во всех креативах, его узнают. GIVEAWAY — готовый повод для постов и писем.</p>
+     <p>Индивидуальные ролики и баннеры с лемуром можем сделать под ваш канал по необходимости.</p><p class="m2">Лемур — лицо бренда: один персонаж во всех креативах и его узнают.</p>
     </div>
     <div class="mvis">
      <figure class="mf f1"><img src="img/m_giveaway.jpg" alt=""><figcaption><b>GIVEAWAY</b><span>Готовый повод для постов и писем</span></figcaption></figure>
@@ -725,14 +725,14 @@ img{image-rendering:auto}
  <div class="models mm" id="models">
   <article class="mc mcm rv">
    <span class="tag">RevShare · рекомендуем</span>
-   <div class="mbig"><b>50<em>%</em></b><span>дохода от игроков в первый месяц.</span></div>
+   <div class="mbig"><b>50<em>%</em></b><span>дохода от игроков. Пожизненно.</span></div>
    <svg class="mcurve" viewBox="0 0 320 120" aria-hidden="true"><defs><linearGradient id="mg1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#E9B949" stop-opacity=".35"/><stop offset="1" stop-color="#E9B949" stop-opacity="0"/></linearGradient></defs>
     <path class="mgrid" d="M0 30H320M0 60H320M0 90H320"/>
     <path class="marea" d="M0 112C60 108 100 96 150 74S250 22 320 8V120H0Z" fill="url(#mg1)"/>
     <path class="mline" d="M0 112C60 108 100 96 150 74S250 22 320 8"/>
     <circle class="mdot" cx="320" cy="8" r="4.5"/></svg>
    <div class="mcap"><span>1-й месяц</span><span>растёт вместе с вашей аудиторией</span></div>
-   <ul><li>Без порогов, с первого игрока</li><li>Дальше условия обсуждаем под ваш объём</li><li>Выплата каждую неделю в USDT</li><li>Без потолка по сумме</li></ul>
+   <ul><li>Без порогов и без срока давности</li><li>Выплата каждую неделю в USDT</li><li>Без потолка по сумме</li></ul>
    <p class="mfor"><i>Подходит</i> тем, кто строит аудиторию надолго</p>
   </article>
   <article class="mc rv" style="--d:1">
@@ -774,7 +774,7 @@ img{image-rendering:auto}
   </div>
  <form class="rv" style="--d:1" onsubmit="return false"><label>Имя или ник<input placeholder="Как к вам обращаться"></label><label>Telegram<input placeholder="@username"></label>
   <label>Основной источник трафика<select><option>Telegram-каналы</option><option>Стримы (Kick, Telegram)</option><option>Почтовая база с согласием</option><option>SEO и сайты</option><option>In-app и push</option><option>Другое</option></select></label>
-  <div class="two"><label>Страна<input placeholder="Например, Казахстан"></label><label>Депозитов в месяц<input placeholder="Примерно"></label></div>
+  <div class="two"><label>Страна<input placeholder="Например: Азербайджан"></label><label>Депозитов в месяц<input placeholder="Примерно"></label></div>
   <button class="btn" id="mag" type="submit">Отправить заявку →</button><p class="fine">Форма пока не отправляет данные.</p></form>
 </div></div></section>
 

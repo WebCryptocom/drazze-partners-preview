@@ -1,2 +1,4 @@
 User-agent: *
 Disallow: /
+
+Sitemap: https://webcryptocom.github.io/drazze-partners-preview/sitemap.xml

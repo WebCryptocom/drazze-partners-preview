@@ -417,6 +417,14 @@ input,select,textarea{font:inherit;color:var(--tx);background:var(--bg);border:1
 @keyframes alf{50%{transform:translateY(-8px) rotate(-1deg)}}
 @media(max-width:900px){.alem{width:180px;margin:10px 0 0 auto}}
 
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;max-width:900px}
+.ccard{display:flex;align-items:center;gap:18px;padding:22px 24px;border-radius:22px;border:1px solid rgba(233,185,73,.14);background:linear-gradient(180deg,#0F0A19,#09050F);box-shadow:inset 0 1px 0 rgba(255,255,255,.05);text-decoration:none;color:inherit;transition:transform .3s var(--e),border-color .3s}
+.ccard:hover{transform:translateY(-4px);border-color:rgba(233,185,73,.45)}
+.ci{flex:none;width:56px;height:56px;border-radius:16px;display:grid;place-items:center}.ci svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ci.tg{background:linear-gradient(180deg,#8A52F5,#5B26C9)}.ci.ml{background:linear-gradient(180deg,#F5DA9B,#C9A45C)}.ci.ml svg{stroke:#1b1205}
+.ct{display:grid;gap:3px;min-width:0}.ct i{font:500 12px var(--fm);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-style:normal}.ct b{font:600 18px var(--fd);overflow-wrap:anywhere}.ct em{font-style:normal;color:rgba(214,206,236,.62);font-size:14px}
+.ca{margin-left:auto;color:#F5DA9B;font-size:20px}
+@media(max-width:560px){.cgrid{grid-template-columns:1fr}.ccard{padding:18px}}
 .fsoc{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.fsoc a{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border:1px solid var(--line);border-radius:999px;color:var(--tx);text-decoration:none;font:600 13px var(--fb);background:rgba(255,255,255,.03);transition:border-color .2s,background .2s}.fsoc a:hover{border-color:var(--gold);background:rgba(233,185,73,.08)}.fsoc svg{width:16px;height:16px;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mu);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -845,12 +853,18 @@ body.rdr-open{overflow:hidden}
  </aside>
  </div></div></section>
 
+<section id="contacts" data-tone="violet"><div class="wrap">
+ <div class="sec-head rv"><span class="eyebrow">Контакты</span><h2>Связаться с нами</h2><p>Пишите в Telegram или на почту: ответим на вопросы по условиям и поможем с запуском.</p></div>
+ <div class="cgrid">
+  <a class="ccard rv" href="https://t.me/+DdV8uXF7fAw0ODBi" rel="noopener" target="_blank"><span class="ci tg"><svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 3z"/></svg></span><span class="ct"><i>Telegram-канал</i><b>DRAZZE WIN Partners</b><em>Новости программы, ставки и материалы</em></span><span class="ca">→</span></a>
+    <a class="ccard rv" style="--d:2" href="mailto:partners@drazzewin.com"><span class="ci ml"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span class="ct"><i>Email</i><b>partners@drazzewin.com</b><em>Для вопросов по условиям и документам</em></span><span class="ca">→</span></a>
+ </div>
+</div></section>
+
 </main>
 <footer><div class="wrap"><span>DRAZZE WIN Partners</span><nav class="fsoc" aria-label="Контакты и соцсети">
-<a href="https://t.me/TG_CHANNEL" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 3z"/></svg>Telegram-канал</a>
-<a href="https://t.me/TG_MANAGER" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Менеджер в Telegram</a>
-<a href="mailto:EMAIL"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>EMAIL</a>
-<a href="https://instagram.com/INSTAGRAM" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>Instagram</a>
+<a href="https://t.me/+DdV8uXF7fAw0ODBi" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 3z"/></svg>Telegram-канал</a>
+<a href="mailto:partners@drazzewin.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>partners@drazzewin.com</a>
 </nav></div></footer>
 
 <script>

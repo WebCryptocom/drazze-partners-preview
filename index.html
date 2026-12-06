@@ -417,6 +417,7 @@ input,select,textarea{font:inherit;color:var(--tx);background:var(--bg);border:1
 @keyframes alf{50%{transform:translateY(-8px) rotate(-1deg)}}
 @media(max-width:900px){.alem{width:180px;margin:10px 0 0 auto}}
 
+.fsoc{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.fsoc a{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border:1px solid var(--line);border-radius:999px;color:var(--tx);text-decoration:none;font:600 13px var(--fb);background:rgba(255,255,255,.03);transition:border-color .2s,background .2s}.fsoc a:hover{border-color:var(--gold);background:rgba(233,185,73,.08)}.fsoc svg{width:16px;height:16px;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mu);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
@@ -597,8 +598,8 @@ img{image-rendering:auto}
 .mbig b{white-space:nowrap}.mc:not(.mcm) .mbig b{font-size:clamp(40px,4.3vw,64px)}
 /* --- блог --- */
 .bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.bcard{position:relative;display:grid;gap:12px;align-content:stretch;grid-template-rows:auto auto 1fr auto;padding:28px;border-radius:22px;border:1px solid rgba(233,185,73,.14);background:linear-gradient(180deg,#0F0A19,#09050F);box-shadow:inset 0 1px 0 rgba(255,255,255,.05);text-decoration:none;color:inherit;transition:transform .3s var(--e),border-color .3s}
-.bcard:hover{transform:translateY(-5px);border-color:rgba(233,185,73,.45)}
+.bcard{position:relative;display:grid;gap:12px;align-content:stretch;grid-template-rows:auto auto auto 1fr auto;padding:28px;overflow:hidden;border-radius:22px;border:1px solid rgba(233,185,73,.14);background:linear-gradient(180deg,#0F0A19,#09050F);box-shadow:inset 0 1px 0 rgba(255,255,255,.05);text-decoration:none;color:inherit;transition:transform .3s var(--e),border-color .3s}
+.bimg{display:block;width:calc(100% + 56px);max-width:none;height:auto;margin:-28px -28px 6px;aspect-ratio:1200/630;object-fit:cover}.bcard:hover{transform:translateY(-5px);border-color:rgba(233,185,73,.45)}
 .bt{justify-self:start;font:500 11.5px var(--fm);letter-spacing:.14em;text-transform:uppercase;color:#E9B949;border:1px solid rgba(233,185,73,.35);padding:5px 10px;border-radius:999px}
 .bcard h3{font:600 clamp(19px,1.5vw,23px)/1.25 var(--fd);letter-spacing:-.01em}
 .bcard p{color:rgba(214,206,236,.66);font-size:15px;line-height:1.55;margin:0}
@@ -613,7 +614,7 @@ img{image-rendering:auto}
 .rdr-b h4{font:600 20px var(--fd);margin:14px 0 0;color:#fff}.rdr-b p{margin:0}.rdr-b ul,.rdr-b ol{margin:0;padding-left:22px;display:grid;gap:6px}.rdr-b b{color:#F5DA9B}
 .rdr-c{justify-self:start;margin-top:14px}
 body.rdr-open{overflow:hidden}
-@media(max-width:900px){.bgrid{grid-template-columns:1fr}.bcard{padding:24px}}
+@media(max-width:900px){.bgrid{grid-template-columns:1fr}.bcard{padding:24px}.bimg{width:calc(100% + 48px);margin:-24px -24px 6px}}
 @media(prefers-reduced-motion:reduce){.t3 .tfl,.t3 .tv::before{animation:none!important}.mline{stroke-dashoffset:0!important}.marea,.mdot{opacity:1!important}.subv .tfl{animation:none!important}.t3 .tfl{animation:none!important}.rf{stroke-dashoffset:270.2!important}.orb{animation:none!important}.alerts span{opacity:1!important;transform:none!important}.inf path{stroke-dashoffset:0!important;animation:none!important}.wk span{transform:none!important}.sl{stroke-dashoffset:0!important}.sa{opacity:1!important}.chat .b{opacity:1!important;transform:none!important}.mt{animation:none!important}*{animation:none!important;transition:none!important}.js .rv,.js .chip{opacity:1;transform:none}.hero h1 .ln>span{transform:none}.chart path{stroke-dashoffset:0}.cl{stroke-dashoffset:0}.ca,.dot{opacity:1}.fr i::after{width:var(--w)}.rung{opacity:1}.pst{opacity:1}}
 .skip{position:absolute;left:-999px;top:0;z-index:99;background:var(--gold);color:#1a1205;padding:10px 16px;border-radius:0 0 10px 0;font:700 13px var(--fd)}.skip:focus{left:0}</style></head>
 <body>
@@ -641,7 +642,7 @@ body.rdr-open{overflow:hidden}
  <div class="fact rv"><span class="v gold" data-n="50" data-s="%">50%</span><span class="k">с первого игрока, пожизненно</span></div>
  <div class="fact rv" style="--d:1"><span class="v" data-n="3" data-s=" дня">3 дня</span><span class="k">проверка перед выплатой</span></div>
  <div class="fact rv" style="--d:2"><span class="v" data-n="10" data-p="$">$10</span><span class="k">минимум на вывод в USDT</span></div>
- <div class="fact rv" style="--d:3"><span class="v" data-n="20369" data-p="от ">от 20 369</span><span class="k">игр от 206 провайдеров на платформе</span></div>
+ <div class="fact rv" style="--d:3"><span class="v" data-n="20468">20 468</span><span class="k">игр от 145 провайдеров на платформе</span></div>
 </div></section>
 
 <section class="big" id="terms" data-tone="violet"><div class="ghost" aria-hidden="true">50</div><div class="wrap"><div class="grid">
@@ -742,8 +743,8 @@ body.rdr-open{overflow:hidden}
   <div class="gl rv"><span class="eyebrow">Каталог</span><h2>Игр больше, чем нужно любому игроку</h2>
    <p>Слоты, live, краш и игровые шоу от ведущих студий в одном каталоге. Игроку не нужно уходить на другой сайт, а вам не нужно искать другой оффер.</p>
    <div class="gs">
-    <div class="gc"><b data-n="206">206</b><span>провайдеров на платформе</span></div>
-    <div class="gc"><b data-n="20369" data-p="от ">от 20 369</b><span>игр в каталоге</span></div>
+    <div class="gc"><b data-n="145">145</b><span>провайдеров на платформе</span></div>
+    <div class="gc"><b data-n="20468">20 468</b><span>игр в каталоге</span></div>
    </div></div>
   <div class="gr rv" style="--d:1"><div class="gglow"></div>
    <div class="gtop">Крупнейшие провайдеры по числу игр</div>
@@ -820,9 +821,9 @@ body.rdr-open{overflow:hidden}
 <section id="blog" data-tone="violet"><div class="wrap">
  <div class="sec-head rv"><span class="eyebrow">Блог</span><h2>Читайте перед стартом</h2><p>Короткие разборы: условия партнёрки, партнёрская сеть и то, как устроены игры.</p></div>
  <div class="bgrid">
-  <a class="bcard rv" href="blog/revshare-hybrid/"><span class="bt">Условия</span><h3>RevShare и Hybrid: что выбрать партнёру онлайн-казино</h3><p>Процент от дохода или CPA плюс процент: как работает каждая модель и кому подходит.</p><span class="bm"><i>4 декабря</i><i>5 мин</i><b>Читать →</b></span></a>
-  <a class="bcard rv" style="--d:1" href="blog/chto-takoe-rtp/"><span class="bt">Для игроков</span><h3>Что такое RTP в слотах и почему он не гарантирует выигрыш</h3><p>Простыми словами: как читать процент возврата и чем RTP отличается от волатильности.</p><span class="bm"><i>4 декабря</i><i>4 мин</i><b>Читать →</b></span></a>
-  <a class="bcard rv" style="--d:2" href="blog/dvuhurovnevaya-partnerka/"><span class="bt">Партнёрская сеть</span><h3>Двухуровневая партнёрка: +5% с приглашённых партнёров</h3><p>Как приглашать партнёров и получать доход второго уровня без вычетов из их комиссии.</p><span class="bm"><i>4 декабря</i><i>3 мин</i><b>Читать →</b></span></a>
+  <a class="bcard rv" href="blog/revshare-hybrid/"><img width="1200" height="630" class="bimg" src="img/blog-revshare-hybrid.jpg" alt="График дохода RevShare и Hybrid" loading="lazy" decoding="async"><span class="bt">Условия</span><h3>RevShare и Hybrid: что выбрать партнёру онлайн-казино</h3><p>Процент от дохода или CPA плюс процент: как работает каждая модель и кому подходит.</p><span class="bm"><i>4 декабря</i><i>5 мин</i><b>Читать →</b></span></a>
+  <a class="bcard rv" style="--d:1" href="blog/chto-takoe-rtp/"><img width="1200" height="630" class="bimg" src="img/blog-chto-takoe-rtp.jpg" alt="Кольцо RTP 96% и барабаны слота" loading="lazy" decoding="async"><span class="bt">Для игроков</span><h3>Что такое RTP в слотах и почему он не гарантирует выигрыш</h3><p>Простыми словами: как читать процент возврата и чем RTP отличается от волатильности.</p><span class="bm"><i>4 декабря</i><i>4 мин</i><b>Читать →</b></span></a>
+  <a class="bcard rv" style="--d:2" href="blog/dvuhurovnevaya-partnerka/"><img width="1200" height="630" class="bimg" src="img/blog-dvuhurovnevaya-partnerka.jpg" alt="Схема двухуровневой партнёрки" loading="lazy" decoding="async"><span class="bt">Партнёрская сеть</span><h3>Двухуровневая партнёрка: +5% с приглашённых партнёров</h3><p>Как приглашать партнёров и получать доход второго уровня без вычетов из их комиссии.</p><span class="bm"><i>4 декабря</i><i>3 мин</i><b>Читать →</b></span></a>
  </div>
 </div></section>
 
@@ -845,7 +846,12 @@ body.rdr-open{overflow:hidden}
  </div></div></section>
 
 </main>
-<footer><div class="wrap"><span>DRAZZE WIN Partners</span></div></footer>
+<footer><div class="wrap"><span>DRAZZE WIN Partners</span><nav class="fsoc" aria-label="Контакты и соцсети">
+<a href="https://t.me/TG_CHANNEL" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 3z"/></svg>Telegram-канал</a>
+<a href="https://t.me/TG_MANAGER" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Менеджер в Telegram</a>
+<a href="mailto:EMAIL"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>EMAIL</a>
+<a href="https://instagram.com/INSTAGRAM" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>Instagram</a>
+</nav></div></footer>
 
 <script>
 (function(){
@@ -860,7 +866,7 @@ var prog=$('#prog'),fig=$('#fig'),spot=$('#spot'),hero=$('.hero');
 addEventListener('scroll',function(){var h=document.documentElement;prog.style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+'%'},{passive:true});
 hero.addEventListener('mousemove',function(e){if(rm)return;var r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;fig.style.transform='translate('+Math.max(0,(x-.5)*-22)+'px,'+(y-.5)*-12+'px)';spot.style.setProperty('--mx',x*100+'%');spot.style.setProperty('--my',y*100+'%')});
 /* выплаты в первом экране */
-var T=$('#toasts'),facts=['50% с первого игрока','Выплата каждую неделю в USDT','Личный менеджер в Telegram','Ролики с лемуром под ваш канал','Кабинет в реальном времени','206 провайдеров и от 20 369 игр'],fi=0;
+var T=$('#toasts'),facts=['50% с первого игрока','Выплата каждую неделю в USDT','Личный менеджер в Telegram','Ролики с лемуром под ваш канал','Кабинет в реальном времени','145 провайдеров и 20 468 игр'],fi=0;
 function toast(){var d=document.createElement('div');d.className='toast';d.innerHTML='<i></i><span>'+facts[fi++%facts.length]+'</span>';T.appendChild(d);setTimeout(function(){d.remove()},5700);while(T.children.length>2)T.firstChild.remove()}
 if(!rm){setTimeout(toast,1800);setInterval(toast,2800)}
 /* 50% при прокрутке */
